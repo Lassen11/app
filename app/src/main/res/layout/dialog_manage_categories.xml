@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏷️"
+        android:textSize="32sp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Управление категориями"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary_light"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Add Category Form -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card_modern"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Добавить новую категорию"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary_light"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Category Name -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="Название категории"
+            app:startIconDrawable="@drawable/ic_target"
+            app:boxStrokeColor="@color/primary_blue"
+            app:hintTextColor="@color/primary_blue">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/categoryNameInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:textColor="@color/text_primary_light" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Category Type -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Тип категории:"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary_light"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/categoryTypeSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/spinner_background" />
+
+        <!-- Icon Selection -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Выберите иконку:"
+            android:textSize="14sp"
+            android:textColor="@color/text_primary_light"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/iconFood2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:text="🍕"
+                android:textSize="16sp"
+                android:background="@drawable/icon_button_background"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/iconTransport2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:text="🚗"
+                android:textSize="16sp"
+                android:background="@drawable/icon_button_background"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/iconEntertainment2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:text="🎬"
+                android:textSize="16sp"
+                android:background="@drawable/icon_button_background"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/iconHealth2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:text="🏥"
+                android:textSize="16sp"
+                android:background="@drawable/icon_button_background"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/iconShopping2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:text="🛒"
+                android:textSize="16sp"
+                android:background="@drawable/icon_button_background"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/iconMoney2"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:text="💰"
+                android:textSize="16sp"
+                android:background="@drawable/icon_button_selected"
+                android:layout_marginEnd="6dp" />
+
+        </LinearLayout>
+
+        <!-- Add Button -->
+        <Button
+            android:id="@+id/addCategoryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="➕ Добавить категорию"
+            android:textColor="@color/white"
+            android:background="@drawable/button_primary"
+            android:padding="12dp" />
+
+    </LinearLayout>
+
+    <!-- Categories List -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Существующие категории"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary_light"
+        android:layout_marginBottom="12dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/categoriesRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="@drawable/card_modern"
+        android:padding="8dp" />
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/closeButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Закрыть"
+            android:textColor="@color/white"
+            android:background="@drawable/button_secondary"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

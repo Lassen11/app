@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Финансовый Учет</string>
+    <string name="welcome_message">Добро пожаловать!</string>
+    <string name="button_text">Нажми меня</string>
+    <string name="counter_text">Счетчик: %d</string>
+    <string name="reset_button">Сбросить</string>
+    <string name="hello_world">Привет, мир!</string>
+    <string name="voice_input_button">🎤 Голосовой ввод</string>
+    <string name="add_transaction_button">➕ Добавить транзакцию</string>
+    <string name="balance_text">Баланс: %.2f руб.</string>
+    <string name="income_text">Доходы: %.2f руб.</string>
+    <string name="expense_text">Расходы: %.2f руб.</string>
+    <string name="voice_hint">💡 Попробуйте сказать: \"Потратил 500 рублей на продукты\" или \"Получил 50000 рублей зарплата\"</string>
+</resources>

@@ -1,0 +1,7 @@
+package com.example.mobileapp.supabase
+
+object SupabaseConfig {
+    const val SUPABASE_URL = "https://gockqcoxxmytqsbmrbxx.supabase.co"
+    const val SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdvY2txY294eG15dHFzYm1yYnh4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTgzODAzMjksImV4cCI6MjA3Mzk1NjMyOX0.-WnBXA8QRocM0DOgGAkxH3mVMDfPxDifz3I3aKeqguM"
+    const val SUPABASE_SERVICE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdvY2txY294eG15dHFzYm1yYnh4Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc1ODM4MDMyOSwiZXhwIjoyMDczOTU2MzI5fQ.ckLRivyFD5auca-XUU6_bVAFcXQdakJTvKID7cM5H80"
+}

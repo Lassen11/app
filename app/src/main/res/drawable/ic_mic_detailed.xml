@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="@color/white">
+    
+    <!-- Основной корпус микрофона -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,14c1.66,0 3,-1.34 3,-3V5c0,-1.66 -1.34,-3 -3,-3S9,3.34 9,5v6c0,1.66 1.34,3 3,3z"/>
+    
+    <!-- Внешний корпус -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M17.3,11c0,-3.87 -3.13,-7 -7,-7s-7,3.13 -7,7c0,3.87 3.13,7 7,7s7,-3.13 7,-7z"/>
+    
+    <!-- Подставка микрофона -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,20c-2.21,0 -4,-1.79 -4,-4h8c0,2.21 -1.79,4 -4,4z"/>
+    
+    <!-- Внутренняя сетка микрофона -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,6c-0.55,0 -1,0.45 -1,1v4c0,0.55 0.45,1 1,1s1,-0.45 1,-1V7c0,-0.55 -0.45,-1 -1,-1z"/>
+    
+    <!-- Верхняя часть с решеткой -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,2c-0.55,0 -1,0.45 -1,1v1c0,0.55 0.45,1 1,1s1,-0.45 1,-1V3c0,-0.55 -0.45,-1 -1,-1z"/>
+    
+    <!-- Детали решетки -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M10,4h4v1h-4z"/>
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M10,6h4v1h-4z"/>
+</vector>

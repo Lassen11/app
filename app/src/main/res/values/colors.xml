@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Modern Financial App Colors -->
+    <color name="primary_color">#FF6366F1</color>
+    <color name="primary_blue">#FF6366F1</color>
+    <color name="primary_blue_dark">#FF4F46E5</color>
+    <color name="primary_blue_light">#FF818CF8</color>
+    <color name="accent_orange">#FFF59E0B</color>
+    <color name="accent_green">#FF10B981</color>
+    <color name="accent_red">#FFEF4444</color>
+    <color name="accent_purple">#FF8B5CF6</color>
+    <color name="accent_pink">#FFEC4899</color>
+    <color name="accent_cyan">#FF06B6D4</color>
+    
+    <!-- Modern Gradient Colors -->
+    <color name="gradient_start_blue">#FF6366F1</color>
+    <color name="gradient_end_blue">#FF8B5CF6</color>
+    <color name="gradient_start_green">#FF10B981</color>
+    <color name="gradient_end_green">#FF06B6D4</color>
+    <color name="gradient_start_orange">#FFF59E0B</color>
+    <color name="gradient_end_orange">#FFEC4899</color>
+    <color name="gradient_start_purple">#FF8B5CF6</color>
+    <color name="gradient_end_purple">#FFEC4899</color>
+    <color name="gradient_start_cyan">#FF06B6D4</color>
+    <color name="gradient_end_cyan">#FF10B981</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#FFF8F9FA</color>
+    <color name="background_dark">#FF121212</color>
+    <color name="surface_light">#FFFFFFFF</color>
+    <color name="surface_dark">#FF1E1E1E</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary_light">#FF212121</color>
+    <color name="text_primary_dark">#FFFFFFFF</color>
+    <color name="text_secondary_light">#FF757575</color>
+    <color name="text_secondary_dark">#FFB3B3B3</color>
+    
+    <!-- Status Colors -->
+    <color name="success_green">#FF4CAF50</color>
+    <color name="error_red">#FFF44336</color>
+    <color name="warning_orange">#FFFF9800</color>
+    <color name="info_blue">#FF2196F3</color>
+    
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="card_shadow">#1A000000</color>
+    <color name="divider_light">#FFE0E0E0</color>
+    <color name="divider_dark">#FF424242</color>
+    
+    <!-- Progress bar colors -->
+    <color name="progress_background">#E0E0E0</color>
+    <color name="progress_stroke">#BDBDBD</color>
+    <color name="progress_start">#4CAF50</color>
+    <color name="progress_end">#8BC34A</color>
+    <color name="progress_warning">#FF9800</color>
+    <color name="progress_danger">#F44336</color>
+    <color name="progress_success">#4CAF50</color>
+</resources>
