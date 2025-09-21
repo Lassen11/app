@@ -146,3 +146,4 @@ INSERT INTO budget_categories (name, is_default, user_id) VALUES
 ('Инвестиции', true, NULL),
 ('Кредит', true, NULL)
 ON CONFLICT (name) DO NOTHING;
+?
